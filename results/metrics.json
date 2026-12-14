@@ -1,0 +1,40 @@
+{
+  "Rolling z-score": {
+    "windows_detected": "2/4",
+    "false_alarm_events": 35,
+    "point_precision": 0.142,
+    "point_recall": 0.034,
+    "hours_from_window_start_to_first_alert": [
+      1.7,
+      45.0
+    ],
+    "model_size_kb": 0.0,
+    "latency_ms_per_window": 0.009
+  },
+  "Isolation Forest": {
+    "windows_detected": "3/4",
+    "false_alarm_events": 14,
+    "point_precision": 0.433,
+    "point_recall": 0.027,
+    "hours_from_window_start_to_first_alert": [
+      16.3,
+      2.8,
+      45.0
+    ],
+    "model_size_kb": 1026.9,
+    "latency_ms_per_window": 3.81
+  },
+  "Autoencoder": {
+    "windows_detected": "3/4",
+    "false_alarm_events": 35,
+    "point_precision": 0.084,
+    "point_recall": 0.052,
+    "hours_from_window_start_to_first_alert": [
+      16.4,
+      1.8,
+      45.1
+    ],
+    "model_size_kb": 16.8,
+    "latency_ms_per_window": 0.129
+  }
+}
